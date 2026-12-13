@@ -1419,3 +1419,165 @@ background-attachment: scroll;
         font-size: 23px;
     }
 }
+
+
+
+/* =========================================
+   PORTFOLIO - FINAL DESIGN ADJUSTMENTS
+   ========================================= */
+
+.portfolio-section {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    padding: 50px 0 80px;
+}
+
+.portfolio-section .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.portfolio-section .section-title {
+    padding-top: 0;
+}
+
+.portfolio-grid {
+    width: 100%;
+    max-width: 1030px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.work-card {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.work-card:nth-child(3n + 1),
+.work-card:nth-child(n + 4) {
+    margin: 0;
+}
+
+.work-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.work-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(35, 25, 18, 0.58);
+    color: #fff;
+    text-align: center;
+
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.work-card:hover .work-overlay,
+.work-card:focus-within .work-overlay {
+    visibility: visible;
+    opacity: 1;
+}
+
+.work-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.work-info > span {
+    display: block;
+    padding: 0;
+    color: #E7D0B4;
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.work-info h3 {
+    position: static;
+    margin: 15px 0 0;
+    font-size: 20px;
+    font-weight: normal;
+    color: #fff;
+}
+
+.work-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding-bottom: 12px;
+}
+
+.work-actions a {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 42px;
+    margin: 0;
+    padding: 0;
+
+    background-color: #fff;
+    color: #858585;
+    font-size: 22px;
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+.work-actions a:hover {
+    background-color: #E7D0B4;
+    color: #35271F;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .work-info > span {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .work-info > span {
+        font-size: 23px;
+    }
+}
