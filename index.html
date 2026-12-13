@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ARCHÉ — luxury interior design inspired by nature, thoughtful spaces and timeless materials.">
+  <title>ARCHÉ | Luxury Interior & Biophilic Design</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+  <!-- FIXED NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container-wide" aria-label="Main navigation">
+      <div class="nav-left">
+        <a class="home-icon" href="#home" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+        <form class="search-box" action="#" role="search">
+          <input type="search" placeholder="Search..." aria-label="Search the site">
+          <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+      </div>
+
+      <ul class="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#welcome">About</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Packages</a></li>
+        <li><a href="#team">Team</a></li>
+        <li class="dropdown">
+          <a href="#news">Journal <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#news">Design Stories</a></li>
+            <li><a href="#services">Our Approach</a></li>
+            <li><a href="#testimonials">Client Notes</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="hero-kicker">ARCHÉ — SPACES WITH SOUL</span>
+        <h1>DESIGN<br>ROOTED IN NATURE.</h1>
+        <p class="hero-copy">
+          Thoughtful interiors, natural textures and quiet luxury.<br>
+          We create spaces that feel as beautiful as they look.
+        </p>
+        <div class="hero-actions">
+          <a class="hero-btn hero-btn-light" href="#welcome">Discover ARCHÉ</a>
+          <a class="hero-btn hero-btn-primary" href="#portfolio">Explore Projects</a>
+        </div>
+      </div>
+      <span class="hero-caption">NATURE MEETS DESIGN.</span>
+    </section>
+
+    <!-- WELCOME -->
+    <section class="section welcome-section" id="welcome">
+      <div class="container">
+        <h2 class="section-title">A More Thoughtful Way to Live</h2>
+        <span class="title-line"></span>
+
+        <div class="welcome-grid">
+          <article class="welcome-card">
+            <i class="fa-solid fa-leaf card-icon"></i>
+            <h3>Nature Inspired</h3>
+            <p>Organic forms, botanical details and natural materials bring every space closer to nature.</p>
+            <a href="#services">Read More</a>
+          </article>
+
+          <article class="welcome-card">
+            <i class="fa-solid fa-gem card-icon"></i>
+            <h3>Quiet Luxury</h3>
+            <p>Refined finishes, warm palettes and considered details create an understated sense of luxury.</p>
+            <a href="#portfolio">Read More</a>
+          </article>
+
+          <article class="welcome-card">
+            <i class="fa-solid fa-compass-drafting card-icon"></i>
+            <h3>Made for You</h3>
+            <p>Every design begins with your lifestyle, your story and the way you want to feel at home.</p>
+            <a href="#contact">Read More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <span class="title-line"></span>
+
+        <div class="portfolio-grid">
+          <article class="work-card">
+            <img src="images/03_portfolio-glowing-flower.jpg" alt="Sculptural botanical inspired interior detail">
+            <div class="work-overlay"><div class="work-info">
+              <span>BOTANICAL CONCEPT</span><h3>Living Forms</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+
+          <article class="work-card">
+            <img src="images/04_portfolio-monstera.jpg" alt="Monstera inspired green interior">
+            <div class="work-overlay"><div class="work-info">
+              <span>RESIDENTIAL</span><h3>Urban Eden</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+
+          <article class="work-card">
+            <img src="images/05_portfolio-orchid.jpg" alt="Orchid inspired elegant design">
+            <div class="work-overlay"><div class="work-info">
+              <span>HOSPITALITY</span><h3>Orchid House</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+
+          <article class="work-card">
+            <img src="images/06_portfolio-fern.jpg" alt="Fern inspired natural interior palette">
+            <div class="work-overlay"><div class="work-info">
+              <span>WELLNESS SPACE</span><h3>Fern Retreat</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+
+          <article class="work-card">
+            <img src="images/07_portfolio-succulent.jpg" alt="Succulent inspired minimal design">
+            <div class="work-overlay"><div class="work-info">
+              <span>MINIMAL LIVING</span><h3>Soft Geometry</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+
+          <article class="work-card">
+            <img src="images/08_portfolio-glowing-mushrooms.jpg" alt="Atmospheric organic forms and warm lighting">
+            <div class="work-overlay"><div class="work-info">
+              <span>EXPERIMENTAL</span><h3>Afterglow</h3>
+              <div class="work-actions"><a href="#contact" aria-label="View project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="#contact" aria-label="Save project"><i class="fa-regular fa-heart"></i></a></div>
+            </div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <h2 class="section-title">What We Create</h2>
+        <span class="title-line"></span>
+
+        <div class="services-grid">
+          <article class="service-card"><i class="fa-solid fa-couch"></i><div><h3>Interior Design</h3><p>Complete interior concepts shaped around comfort, character and timeless style.</p></div></article>
+          <article class="service-card"><i class="fa-solid fa-house"></i><div><h3>Residential Spaces</h3><p>Warm, personal homes designed to support the rhythm of everyday life.</p></div></article>
+          <article class="service-card"><i class="fa-solid fa-store"></i><div><h3>Commercial Design</h3><p>Distinctive spaces for brands, studios and hospitality experiences.</p></div></article>
+          <article class="service-card"><i class="fa-solid fa-leaf"></i><div><h3>Biophilic Design</h3><p>Natural light, greenery and organic materials woven into the built environment.</p></div></article>
+          <article class="service-card"><i class="fa-solid fa-palette"></i><div><h3>Material & Styling</h3><p>Curated palettes, finishes, furniture and objects that bring the concept together.</p></div></article>
+          <article class="service-card"><i class="fa-solid fa-ruler-combined"></i><div><h3>Space Planning</h3><p>Intelligent layouts that make every corner feel considered and effortless.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section choose-section" id="about">
+      <div class="container choose-layout">
+        <div class="choose-copy">
+          <h2 class="section-title left-title">Why Choose ARCHÉ</h2>
+          <span class="title-line left-line"></span>
+          <p class="choose-intro">
+            We believe the best spaces do more than look beautiful. They support the way we live,
+            connect us with nature and make everyday moments feel meaningful. ARCHÉ brings
+            architecture, interiors and natural inspiration together in one thoughtful vision.
+          </p>
+          <ul class="choose-list">
+            <li><i class="fa-solid fa-check"></i><span>Personal concepts shaped around your lifestyle.</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Natural materials and carefully layered textures.</span></li>
+            <li><i class="fa-solid fa-check"></i><span>A balance of function, beauty and lasting quality.</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Close attention to detail from idea to final styling.</span></li>
+          </ul>
+        </div>
+
+        <div class="choose-visual">
+          <div class="choose-image">
+            <img src="images/02_about-research-lab.jpg" alt="ARCHÉ creative research and materials studio">
+          </div>
+          <div class="slider-dots" aria-label="Image slider indicators">
+            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats-section">
+      <div class="stats-overlay"></div>
+      <div class="container stats-grid">
+        <div class="stat-item"><i class="fa-solid fa-house-chimney"></i><strong>120+</strong><span>Spaces Reimagined</span></div>
+        <div class="stat-item"><i class="fa-solid fa-seedling"></i><strong>35+</strong><span>Natural Materials</span></div>
+        <div class="stat-item"><i class="fa-solid fa-award"></i><strong>18</strong><span>Design Awards</span></div>
+        <div class="stat-item"><i class="fa-solid fa-heart"></i><strong>98%</strong><span>Client Satisfaction</span></div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Our Design Packages</h2>
+        <span class="title-line"></span>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>THE ESSENTIAL</h3>
+            <div class="price-circle"><strong>$250</strong><span>/ ROOM</span></div>
+            <ul><li>Design Consultation</li><li>Space Planning</li><li>Colour Direction</li><li>Concept Moodboard</li></ul>
+            <a href="#contact" class="purchase-btn">Get Started</a>
+          </article>
+
+          <article class="price-card">
+            <h3>THE SIGNATURE</h3>
+            <div class="price-circle"><strong>$650</strong><span>/ ROOM</span></div>
+            <ul><li>Everything in Essential</li><li>3D Design Concept</li><li>Material Selection</li><li>Furniture & Lighting Plan</li></ul>
+            <a href="#contact" class="purchase-btn">Get Started</a>
+          </article>
+
+          <article class="price-card">
+            <h3>THE BESPOKE</h3>
+            <div class="price-circle"><strong>$990</strong><span>/ PROJECT</span></div>
+            <ul><li>Full Interior Concept</li><li>Detailed 3D Visuals</li><li>Custom Material Palette</li><li>Project Design Guidance</li></ul>
+            <a href="#contact" class="purchase-btn">Get Started</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-overlay"></div>
+      <div class="container testimonials-grid">
+        <article class="testimonial">
+          <img src="images/people/olivia-martin.jpg" alt="Portrait of Olivia Martin">
+          <div class="testimonial-heading"><h3>Olivia Martin</h3><span>Private Residence Client</span></div>
+          <p>ARCHÉ understood exactly how we wanted our home to feel. Every material, detail and corner feels calm, warm and beautifully considered.</p>
+        </article>
+
+        <article class="testimonial">
+          <img src="images/people/daniel-woods.jpg" alt="Portrait of Daniel Woods">
+          <div class="testimonial-heading"><h3>Daniel Woods</h3><span>Creative Studio Founder</span></div>
+          <p>The team created a space that feels connected to nature without compromising on sophistication. The result is both functional and inspiring.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team-section" id="team">
+      <div class="container">
+        <h2 class="section-title">Meet the Creative Team</h2>
+        <span class="title-line"></span>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="images/people/amelia-hart.jpg" alt="Portrait of Amelia Hart">
+              <div class="team-social">
+                <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#team" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+            <h3>Amelia Hart</h3><p>CREATIVE DIRECTOR</p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="images/people/oliver-reed.jpg" alt="Portrait of Oliver Reed">
+              <div class="team-social">
+                <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#team" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+            <h3>Oliver Reed</h3><p>INTERIOR ARCHITECT</p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="images/people/sophia-lane.jpg" alt="Portrait of Sophia Lane">
+              <div class="team-social">
+                <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#team" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+            <h3>Sophia Lane</h3><p>MATERIALS DESIGNER</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="section news-section" id="news">
+      <div class="container">
+        <h2 class="section-title">The ARCHÉ Journal</h2>
+        <span class="title-line"></span>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <img src="images/12_botanical-lounge.jpg" alt="Botanical lounge interior inspiration">
+            <div class="news-meta"><span><i class="fa-solid fa-user"></i> ARCHÉ Studio</span><span><i class="fa-regular fa-calendar"></i> 08 Dec</span><span><i class="fa-regular fa-comment"></i> 24</span></div>
+            <h3>The Beauty of Biophilic Design</h3>
+            <p>Discover how natural light, greenery and organic materials can transform the feeling of an interior.</p>
+            <a href="#contact">Read More</a>
+          </article>
+
+          <article class="news-card">
+            <img src="images/13_leaf-detail.jpg" alt="Close-up of natural leaf texture">
+            <div class="news-meta"><span><i class="fa-solid fa-user"></i> ARCHÉ Studio</span><span><i class="fa-regular fa-calendar"></i> 10 Dec</span><span><i class="fa-regular fa-comment"></i> 18</span></div>
+            <h3>Choosing Natural Textures</h3>
+            <p>From stone and timber to linen and living greenery, explore the materials that add depth and warmth.</p>
+            <a href="#contact">Read More</a>
+          </article>
+
+          <article class="news-card">
+            <img src="images/16_contact-greenhouse.jpg" alt="Greenhouse architecture and nature">
+            <div class="news-meta"><span><i class="fa-solid fa-user"></i> ARCHÉ Studio</span><span><i class="fa-regular fa-calendar"></i> 12 Dec</span><span><i class="fa-regular fa-comment"></i> 31</span></div>
+            <h3>Spaces That Grow With You</h3>
+            <p>A thoughtful space is never static. Learn how flexible design can evolve with the people who live in it.</p>
+            <a href="#contact">Read More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-content">
+      <a href="#home" class="footer-brand">ARCHÉ</a>
+      <p class="footer-tagline">SPACES WITH SOUL. ROOTED IN NATURE.</p>
+      <div class="footer-image">
+        <img src="images/16_contact-greenhouse.jpg" alt="ARCHÉ nature-inspired design">
+      </div>
+      <div class="footer-socials">
+        <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#contact" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+      <p class="copyright">© 2026 ARCHÉ. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+</body>
+</html>
